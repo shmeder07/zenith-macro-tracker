@@ -1,0 +1,56 @@
+{
+    "custom_foods": {
+        "Oats": {
+            "calories": 150,
+            "protein": 5,
+            "carbs": 23,
+            "fat": 3
+        },
+        "White Rice": {
+            "serving_size": 100.0,
+            "serving_unit": "g",
+            "calories": 356.0,
+            "protein": 6.5,
+            "carbs": 72.5,
+            "fat": 3.0
+        }
+    },
+    "daily_logs": {
+        "2026-06-30": {
+            "totals": {
+                "calories": 924.0,
+                "protein": 62.75,
+                "carbs": 133.25,
+                "fat": 11.0
+            },
+            "entries": [
+                {
+                    "time": "N/A",
+                    "meal": "Legacy Log",
+                    "name": "Imported Data",
+                    "amount": "N/A",
+                    "calories": 774.0,
+                    "protein": 57.75,
+                    "carbs": 110.25,
+                    "fat": 8.0
+                },
+                {
+                    "time": "11:33 AM",
+                    "meal": "Breakfast",
+                    "name": "Oats",
+                    "amount": "1.0 serving",
+                    "calories": 150.0,
+                    "protein": 5.0,
+                    "carbs": 23.0,
+                    "fat": 3.0
+                }
+            ]
+        }
+    },
+    "targets": {
+        "calories": 2200.0,
+        "protein": 180.0,
+        "carbs": 225.0,
+        "fat": 50.0
+    }
+}
